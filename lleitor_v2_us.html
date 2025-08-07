@@ -81,8 +81,8 @@
             reader.onloadend = async () => {
                 const base64Data = reader.result.split(',')[1];
                 try {
-                    // --- SUA CHAVE GEMINI AQUI ---
-                    const genAI = new google.generativeai.GoogleGenerativeAI(AIzaSyAPwR4iWpj0sy_xBqgku1kUDKMQArJyqEQ);
+                    // --- COLE SUA CHAVE DO GEMINI AQUI ---
+                    const genAI = new google.generativeai.GoogleGenerativeAI("AIzaSyAPwR4iWpj0sy_xBqgku1kUDKMQArJyqEQ");
                     const model = genAI.getGenerativeModel({ model: "gemini-pro-vision" });
                     const prompt = "Please analyze this invoice/receipt and extract the following information in JSON format: establishmentName (string), transactionDate (string, format YYYY-MM-DD), totalAmount (number), and items (array of objects, each with description (string) and price (number)).";
                     
